@@ -24,7 +24,7 @@ OAuth2 e JWT.
 
 1. Clone o repositório:
    ```bash
-   git clone <url-do-repositorio>
+   git clone https://github.com/MikaelMartins/fastapi-orders.git
    cd fastapi-orders
    ```
 
